@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg,#1a1626 0%, #241a33 100%);
+    width: 1200px;
+    padding: 44px;
+    color: #ece8f5;
+  }
+  .head { text-align:center; margin-bottom: 30px; }
+  .head h1 { font-size: 40px; letter-spacing:-1px; }
+  .head h1 .emoji { font-size:38px; }
+  .head p { color:#b3a9c9; font-size:18px; margin-top:8px; }
+  .q {
+    background:#2d2340; border:1px solid #4a3a66; border-radius:14px;
+    padding:16px 22px; margin:0 auto 30px; max-width:780px; text-align:center;
+    font-size:17px; color:#d8cff0;
+  }
+  .q b { color:#c9a3ff; }
+  .q .typo { color:#ff8a8a; text-decoration: underline wavy #ff8a8a; }
+  .cols { display:flex; gap:22px; }
+  .col { flex:1; background:#1f1830; border-radius:18px; overflow:hidden; border:1px solid #3a2e52; }
+  .bar { padding:14px 20px; font-weight:700; font-size:17px; display:flex; align-items:center; gap:9px; }
+  .bar.bad { background:#3a2433; color:#ffb4c4; }
+  .bar.good { background:#22402f; color:#9be8b8; }
+  .body { padding:20px 22px; font-size:15px; line-height:1.6; }
+  .bad .body { color:#a99fbd; }
+  .good .body { color:#e8e2f5; }
+  .body p { margin-bottom:12px; }
+  .jargon { color:#ff9d9d; font-weight:600; }
+  .pop { color:#ffd479; font-weight:700; }
+  code { background:#3a2e52; padding:2px 7px; border-radius:5px; font-size:13px; color:#d6c6ff; }
+  .tag { display:inline-block; font-size:12px; padding:3px 9px; border-radius:20px; margin-left:auto; font-weight:600; }
+  .tag.bad { background:#54283a; color:#ff9db4; }
+  .tag.good { background:#234a33; color:#86e6ad; }
+  .foot { text-align:center; margin-top:26px; color:#9486ad; font-size:14px; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1><span class="emoji">🐒</span> Monkify</h1>
+    <p>Same brainpower. Baby words. Reads past your typos.</p>
+  </div>
+
+  <div class="q">
+    💬 <b>You:</b> "explain how does HTTPS keep my password safe <span class="typo">wen</span> i log in to a <span class="typo">websight</span>"
+  </div>
+
+  <div class="cols">
+    <div class="col">
+      <div class="bar bad">😐 Normal Claude <span class="tag bad">jargon wall</span></div>
+      <div class="body">
+        <p>When you log in, HTTPS scrambles your password via the <span class="jargon">TLS handshake</span>...</p>
+        <p>The server presents an X.509 <span class="jargon">certificate</span> signed by a trusted <span class="jargon">Certificate Authority</span>, then both parties derive a shared symmetric key using <span class="jargon">asymmetric cryptography</span> and ephemeral key exchange...</p>
+        <p>All subsequent payloads are encrypted, ensuring confidentiality, integrity, and authentication against MITM adversaries.</p>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="bar good">🐒 With Monkify <span class="tag good">monkey-proof</span></div>
+      <div class="body">
+        <p><span class="pop">Big idea:</span> HTTPS puts your password in a <b>locked box</b> before it leaves your computer. Only the website has the key.</p>
+        <p>Think of mailing a secret. You lock it in a steel box. Bad guys can grab the box — but they can't open it.</p>
+        <p>The site also shows an <b>ID card</b> a trusted boss signed, so you know it's the real site, not a fake.</p>
+        <p>Your password turns into junk like <code>8x#kP2</code>. Snoops see only junk.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">Notice: nothing got dropped — fake-site check, snoops, the catch. Same answer, smaller words. And it never mentioned the typos. 🍌</div>
+</body>
+</html>

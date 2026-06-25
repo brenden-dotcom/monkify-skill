@@ -2,6 +2,8 @@
 
 **Think big. Talk small.**
 
+![Monkify before and after](assets/before-after.png)
+
 Monkify is a [Claude skill](https://docs.claude.com/en/docs/claude-code/skills) that makes Claude keep its full brainpower but explain the answer in dead-simple, jargon-free words — like it's talking to a smart 10-year-old (or, theoretically, a monkey 🍌). It also quietly reads past your typos so you can type fast and messy.
 
 The key trick: **it only simplifies the *words*, never the *thinking*.** Same correct, complete answer — just said in small words.
