@@ -1,0 +1,11 @@
+{
+  "name": "monkify",
+  "description": "Think big, talk small: full reasoning depth, kindergarten-simple explanations, silent typo autocorrect.",
+  "version": "1.0.0",
+  "author": {
+    "name": "BrandMage",
+    "email": "brenden@thebrandmage.com"
+  },
+  "homepage": "https://github.com/brenden-dotcom/monkify-skill",
+  "license": "MIT"
+}

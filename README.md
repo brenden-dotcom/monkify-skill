@@ -43,26 +43,39 @@ Notice: the Monkify version didn't *drop* anything — fake-site check, eavesdro
 
 ## Install
 
-Skills live in a folder Claude reads automatically. Drop the `monkify` folder into your skills directory.
+Pick whichever matches your Claude. The first one is the easiest.
 
-**Mac / Linux:**
+### ⭐ Claude Code — two commands (recommended)
+
+In Claude Code, just paste these:
+
+```
+/plugin marketplace add brenden-dotcom/monkify-skill
+/plugin install monkify@monkify
+```
+
+Done. No files to copy, no folders to find. Restart Claude Code if it asks.
+
+### claude.ai — one zip upload
+
+1. Download **[monkify.zip](https://github.com/brenden-dotcom/monkify-skill/releases/latest)** from the Releases page.
+2. In claude.ai, go to **Settings → Capabilities → Skills**.
+3. Click **Upload skill** and pick the zip.
+
+### Manual (any setup)
+
+Copy the `monkify` folder into your skills directory:
+
 ```bash
 git clone https://github.com/brenden-dotcom/monkify-skill.git
-cp -r monkify-skill/monkify ~/.claude/skills/
+cp -r monkify-skill/skills/monkify ~/.claude/skills/
 ```
 
-**Windows (PowerShell):**
+Windows (PowerShell):
 ```powershell
 git clone https://github.com/brenden-dotcom/monkify-skill.git
-Copy-Item -Recurse monkify-skill\monkify "$env:USERPROFILE\.claude\skills\"
+Copy-Item -Recurse monkify-skill\skills\monkify "$env:USERPROFILE\.claude\skills\"
 ```
-
-That's it. Your skills folder should now have:
-```
-~/.claude/skills/monkify/SKILL.md
-```
-
-Restart Claude (or start a new chat) and it'll pick the skill up.
 
 ---
 

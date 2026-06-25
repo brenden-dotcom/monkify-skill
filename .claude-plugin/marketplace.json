@@ -1,0 +1,20 @@
+{
+  "name": "monkify",
+  "description": "Claude keeps full brainpower but explains everything in dead-simple, monkey-proof words. Reads past your typos too.",
+  "owner": {
+    "name": "BrandMage",
+    "email": "brenden@thebrandmage.com"
+  },
+  "plugins": [
+    {
+      "name": "monkify",
+      "description": "Think big, talk small: full reasoning depth, kindergarten-simple explanations, silent typo autocorrect.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "BrandMage",
+        "email": "brenden@thebrandmage.com"
+      }
+    }
+  ]
+}
